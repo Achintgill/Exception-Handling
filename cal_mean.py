@@ -7,7 +7,7 @@ try:
     total=0
 
     for i in range(n):
-        num=float(input("Enter number {}: ".format(i+1)))
+        num=float(input("Enter number: "))
         total+=num
 
     mean=total/n

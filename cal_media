@@ -1,0 +1,13 @@
+#Write a program to calculate the median and handle an empty dataset.
+
+import statistics
+def find_median(data):
+    if len(data) == 0:
+        raise ValueError("Dataset cannot be empty")
+    return statistics.median(data)
+
+try:
+    dataset = [4,6,9,8,9,9,3,1,4,6,8]
+    print("Median: ", find_median(dataset))
+except ValueError as e:
+    print("Error: ", e)

@@ -1,3 +1,5 @@
+#Write a program to calculate the mean of \(N\) numbers and handle invalid input.
+
 try:
     n=int(input("Enter the number of elements: "))
     if n <= 0:
@@ -5,7 +7,7 @@ try:
     else:
         total = 0
         for i in range(n):
-            num = float(input("Enter number {}: ".format(i + 1)))
+            num = float(input("Enter number: "))
             total += num
         mean = total / n
         print("The mean is:", mean)

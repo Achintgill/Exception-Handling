@@ -1,0 +1,12 @@
+#Write a program to divide two numbers and handle division by zero.
+
+try:
+    a=float(input("Enter a numerator: "))
+    b=float(input("Enter a denominator: "))
+    print("Result: ", a/b)
+
+except ZeroDivisionError:
+    print("Error: Division by zero is not allowed.")
+
+except ValueError:
+    print("Error: Please enter valid numbers.")
